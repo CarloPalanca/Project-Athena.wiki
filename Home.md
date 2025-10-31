@@ -6,6 +6,9 @@
 
 An advanced 6-channel line follower engineered to navigate complex tracks with zigzags, intersections, and dashed lines using pure logic control instead of PID. Its rule-based programming ensures consistent, precise, and 100% accurate line detection and path completion, showcasing efficient algorithmic design and sensor coordination.
 
+Here is an actual size of the project:
+![IMG_9184](https://github.com/user-attachments/assets/0f79c634-80c2-41d5-a8f0-4820328a7553)
+
 ---
 
 ## ⚙️ Key Features
